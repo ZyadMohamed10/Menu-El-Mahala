@@ -1,0 +1,310 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sim-project version="15.21" multi-file="no" uid="simpe26f2f94014a408999b395e0be5ce8ef" creation-date="12/01/2026 06:59:52">
+  <meta>
+    <name>DFD-Level-1</name>
+    <authors> </authors>
+    <description />
+  </meta>
+  <counters diagrams="1" models="1">
+    <entity-names>
+      <counter>
+        <item-type type-id="dfd-process" type="Process" />
+        <value>4</value>
+      </counter>
+      <counter>
+        <item-type type="Unknown" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="dfd-external" type="External" />
+        <value>5</value>
+      </counter>
+      <counter>
+        <item-type type-id="dfd-data-store" type="Data Store" />
+        <value>2</value>
+      </counter>
+    </entity-names>
+    <entity-ids>
+      <counter>
+        <item-type type-id="text" type="Text" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="dfd-external" type="External" />
+        <value>6</value>
+      </counter>
+      <counter>
+        <item-type type-id="dfd-data-store" type="Data Store" />
+        <value>3</value>
+      </counter>
+      <counter>
+        <item-type type-id="dfd-data-flow" type="Data Flow" />
+        <value>28</value>
+      </counter>
+      <counter>
+        <item-type type-id="universal-connector" type="Universal Connector" />
+        <value>5</value>
+      </counter>
+    </entity-ids>
+    <diagrams />
+    <fields />
+  </counters>
+  <alias-groups />
+  <management uid="md-e814bd33cd864f2791b7dfab914a6f30" name="" task-id-sequence="0">
+    <persons>
+      <person id="">
+        <first-name />
+        <last-name />
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+      </person>
+    </persons>
+    <teams />
+    <sprints />
+    <projects />
+    <modules />
+    <tasks />
+    <to-dos />
+  </management>
+  <glossary id="glsr-52981618236e4778a6ff5472cb41d4f1" name="" order-index="-1" />
+  <types default="UML">
+    <type-sets>
+      <type-set file="UmlTypes.xml" />
+    </type-sets>
+    <custom-types>
+      <parameters />
+      <types />
+    </custom-types>
+  </types>
+  <items />
+  <models>
+    <model id="pe962c0c132d4489382f3d1ec4a391e27_525518353" name="Model1" namespace="" order-index="1">
+      <meta>
+        <authors>
+          <author> </author>
+        </authors>
+        <description />
+        <creation-date>12/01/2026 07:00:06</creation-date>
+        <change-date>01/01/0001 00:00:00</change-date>
+        <revision-count>0</revision-count>
+        <version />
+      </meta>
+      <abstract-items />
+      <sub-models />
+      <diagram type="gane-sarson-data-flow" id="p1ecbe13f842b43ce94c99076f9438166_778940038" name="Diagram1" order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="-33,77" zoom="0.6">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author> </author>
+          </authors>
+          <description />
+          <creation-date>12/01/2026 07:00:06</creation-date>
+          <change-date>12/01/2026 07:28:29</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="30a95f429dfd4fd5beee3a8b1e8d4200" cid="DFE001" type="dfd-external" name="End User" creator="" creation-date="12/01/2026 07:02:31" />
+          <item id="9298c3cd5d9645c0aa221cf1953b8a0a" cid="DFF027" type="dfd-data-flow" name="Launch social intent" creator="" creation-date="12/01/2026 07:28:29" from="c81a358ae587405a92eed3be36f35c04" to="fa302227ffe84573bda0282c65a36cb3" />
+          <item id="111fc284c6d64549bdeead656bafa60e" cid="DFF023" type="dfd-data-flow" name="Restaurant &amp; favorites status" creator="" creation-date="12/01/2026 07:20:19" from="56e3791252134a4680fb6eb4aa34dd76" to="905154688b8d4c9298d756a32209bf06" />
+          <item id="93225fc1819747ed8e203502e96859ae" cid="DFF017" type="dfd-data-flow" name="Restaurant list, menus" creator="" creation-date="12/01/2026 07:12:46" from="ccf4557065cc43b5a6cf13e26b66f245" to="30a95f429dfd4fd5beee3a8b1e8d4200" />
+          <item id="516bda5edc41404d84a244f7d596f6f0" cid="DFF010" type="dfd-data-flow" name="Taps" creator="" creation-date="12/01/2026 07:09:09" from="30a95f429dfd4fd5beee3a8b1e8d4200" to="ccf4557065cc43b5a6cf13e26b66f245" />
+          <item id="56e3791252134a4680fb6eb4aa34dd76" cid="D2" type="dfd-data-store" name="Favorites" creator="" creation-date="12/01/2026 07:03:35" />
+          <item id="259f1a1ea973454aa8402bae962126af" cid="DFF018" type="dfd-data-flow" name="Tap restaurant" creator="" creation-date="12/01/2026 07:13:18" from="30a95f429dfd4fd5beee3a8b1e8d4200" to="905154688b8d4c9298d756a32209bf06" />
+          <item id="39b6283e46fd444ca4966f701c6d2af9" cid="DFF020" type="dfd-data-flow" name="Tap Call/Map button" creator="" creation-date="12/01/2026 07:13:56" from="30a95f429dfd4fd5beee3a8b1e8d4200" to="c81a358ae587405a92eed3be36f35c04" />
+          <item id="ccf4557065cc43b5a6cf13e26b66f245" cid="1" type="dfd-process" name="Browse &amp; Search" creator="" creation-date="12/01/2026 07:00:10" />
+          <item id="ce29307a738f4942839c40cbc657536b" cid="DFF024" type="dfd-data-flow" name="Query/Read" creator="" creation-date="12/01/2026 07:27:28" from="d5a66eef62d544f9aab0a43375e236f5" to="ccf4557065cc43b5a6cf13e26b66f245" />
+          <item id="381271e0bdb9400f8471689331e7be53" cid="DFF021" type="dfd-data-flow" creator="" creation-date="12/01/2026 07:18:57" from="b590466888b446c2b4b86d9c3c7aba70" to="56e3791252134a4680fb6eb4aa34dd76" />
+          <item id="1d92778e6b8a4236a1e305041477f76c" cid="DFF013" type="dfd-data-flow" name="Search text, filters" creator="" creation-date="12/01/2026 07:11:01" from="30a95f429dfd4fd5beee3a8b1e8d4200" to="ccf4557065cc43b5a6cf13e26b66f245" />
+          <item id="b590466888b446c2b4b86d9c3c7aba70" cid="2" type="dfd-process" name="Manage Favorites" creator="" creation-date="12/01/2026 07:00:17" />
+          <item id="adfa477f90e045d485baa71d4b89adde" cid="DFE002" type="dfd-external" name="Android Phone Dialer" creator="" creation-date="12/01/2026 07:02:47" />
+          <item id="0ae5a73d14a642928f2dfd181bfbd5d3" cid="DFF026" type="dfd-data-flow" name="Launch call intent" creator="" creation-date="12/01/2026 07:28:04" from="c81a358ae587405a92eed3be36f35c04" to="29bed5b423e140a7978d3873e3d50cc4" />
+          <item id="de6f152085e34e8a84a9c6e3e2cfef1e" cid="DFF025" type="dfd-data-flow" name="Launch maps intent" creator="" creation-date="12/01/2026 07:27:48" from="c81a358ae587405a92eed3be36f35c04" to="adfa477f90e045d485baa71d4b89adde" />
+          <item id="5bcfa72c28c64bcdbd6d5329ae11f646" cid="DFF022" type="dfd-data-flow" name="Save/Write" creator="" creation-date="12/01/2026 07:19:16" from="d5a66eef62d544f9aab0a43375e236f5" to="905154688b8d4c9298d756a32209bf06" />
+          <item id="c81a358ae587405a92eed3be36f35c04" cid="4" type="dfd-process" name="Launch Intent" creator="" creation-date="12/01/2026 07:01:03" />
+          <item id="f79cf40dd78144398b6fa961c3010ece" cid="DFF015" type="dfd-data-flow" name="Favorite toggle confirm" creator="" creation-date="12/01/2026 07:12:23" from="b590466888b446c2b4b86d9c3c7aba70" to="30a95f429dfd4fd5beee3a8b1e8d4200" />
+          <item id="905154688b8d4c9298d756a32209bf06" cid="3" type="dfd-process" name="Display Details" creator="" creation-date="12/01/2026 07:00:20" />
+          <item id="d8618be8430049dca95342a980dd9c37" cid="DFF019" type="dfd-data-flow" name="Display details" creator="" creation-date="12/01/2026 07:13:29" from="905154688b8d4c9298d756a32209bf06" to="30a95f429dfd4fd5beee3a8b1e8d4200" />
+          <item id="1baca783acc748d48c51740eae6af51b" cid="DFF014" type="dfd-data-flow" name="Manage favorite" creator="" creation-date="12/01/2026 07:11:38" from="30a95f429dfd4fd5beee3a8b1e8d4200" to="b590466888b446c2b4b86d9c3c7aba70" />
+          <item id="fa302227ffe84573bda0282c65a36cb3" cid="DFE004" type="dfd-external" name="Facebook &amp; Instagram Apps" creator="" creation-date="12/01/2026 07:03:05" />
+          <item id="d5a66eef62d544f9aab0a43375e236f5" cid="D1" type="dfd-data-store" name="restaurants.json (Local Data File)" creator="" creation-date="12/01/2026 07:03:23" />
+          <item id="29bed5b423e140a7978d3873e3d50cc4" cid="DFE003" type="dfd-external" name="Google Maps App" creator="" creation-date="12/01/2026 07:02:59" />
+        </abstract-items>
+        <layer id="ec53b30c3b004e5a858168b04748dce8" name="Default" visible="true" enabled="true" locked="false">
+          <item id="ccf4557065cc43b5a6cf13e26b66f245" iid="a9c47b139c3d4880b4a528116f95847e" creation-date="12/01/2026 07:00:10" order-index="0" type="entity">
+            <layout ax="337" ay="143" awidth="146" aheight="112" x="337" y="143" width="146" height="112" />
+          </item>
+          <item id="b590466888b446c2b4b86d9c3c7aba70" iid="f1974041487c4d50ad5f47103e8bcb14" creation-date="12/01/2026 07:00:17" order-index="1" type="entity">
+            <layout ax="566" ay="327" awidth="146" aheight="112" x="566" y="327" width="146" height="112" />
+          </item>
+          <item id="905154688b8d4c9298d756a32209bf06" iid="a45135a1f37a462db4f7edb8633b6eb7" creation-date="12/01/2026 07:00:20" order-index="2" type="entity">
+            <layout ax="566" ay="532" awidth="146" aheight="119" x="566" y="532" width="146" height="119" />
+          </item>
+          <item id="c81a358ae587405a92eed3be36f35c04" iid="f3d8aa52df26413892dae480f59d9d0d" creation-date="12/01/2026 07:01:03" order-index="3" type="entity">
+            <layout ax="1019" ay="720" awidth="146" aheight="128" x="1019" y="720" width="146" height="128" />
+          </item>
+          <item id="30a95f429dfd4fd5beee3a8b1e8d4200" iid="6d5767e7c6934bf9ac12cc9bc3e8005d" creation-date="12/01/2026 07:02:31" order-index="4" type="entity">
+            <layout ax="-20" ay="311" awidth="208" aheight="163" x="-20" y="311" width="208" height="163" />
+          </item>
+          <item id="adfa477f90e045d485baa71d4b89adde" iid="a422e43297284e6ba3f4d1d598f5157c" creation-date="12/01/2026 07:02:47" order-index="5" type="entity">
+            <layout ax="1367" ay="311" awidth="133" aheight="90" x="1367" y="311" width="133" height="90" />
+          </item>
+          <item id="29bed5b423e140a7978d3873e3d50cc4" iid="5bf1f3ae4c454b98a28d20403f333fc4" creation-date="12/01/2026 07:02:59" order-index="6" type="entity">
+            <layout ax="1367" ay="495" awidth="133" aheight="100" x="1367" y="495" width="133" height="100" />
+          </item>
+          <item id="fa302227ffe84573bda0282c65a36cb3" iid="185ef44a5a784c6286fa1e2550f0df31" creation-date="12/01/2026 07:03:05" order-index="7" type="entity">
+            <layout ax="1367" ay="672" awidth="133" aheight="112" x="1367" y="672" width="133" height="112" />
+          </item>
+          <item id="d5a66eef62d544f9aab0a43375e236f5" iid="f675dad3fe214befa6ea5e58b4eecd52" creation-date="12/01/2026 07:03:23" order-index="9" type="entity">
+            <layout ax="677" ay="156" awidth="264" aheight="47" x="677" y="156" width="264" height="47" />
+          </item>
+          <item id="56e3791252134a4680fb6eb4aa34dd76" iid="431787334f5d4dfe97f61122ad1cf443" creation-date="12/01/2026 07:03:35" order-index="10" type="entity">
+            <layout ax="941" ay="474" awidth="224" aheight="47" x="941" y="474" width="224" height="47" />
+          </item>
+          <item id="516bda5edc41404d84a244f7d596f6f0" iid="70f418f4bc8d486585f73191a7501be9" creation-date="12/01/2026 07:09:09" order-index="11" type="relation">
+            <layout line-style="perpendicular" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="84" y1="311" x2="337" y2="199" start-border-pos="0.125" end-border-pos="0.875" start-local-pos="104" end-local-pos="45" name-position="-16,-9">
+              <points>
+                <point x="84" y="311" />
+                <point x="337" y="199" />
+              </points>
+            </layout>
+            <relation from="30a95f429dfd4fd5beee3a8b1e8d4200" from-iid="6d5767e7c6934bf9ac12cc9bc3e8005d" to="ccf4557065cc43b5a6cf13e26b66f245" to-iid="a9c47b139c3d4880b4a528116f95847e" />
+          </item>
+          <item id="1d92778e6b8a4236a1e305041477f76c" iid="1952ad4b1678414cadbd474eb0f7eb60" creation-date="12/01/2026 07:11:01" order-index="13" type="relation">
+            <layout line-style="perpendicular" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="8" y1="311" x2="337" y2="143" start-border-pos="0.03365384787321091" end-border-pos="0" start-local-pos="104" end-local-pos="-19" name-position="-9,-13">
+              <points>
+                <point x="8" y="311" />
+                <point x="337" y="143" />
+              </points>
+            </layout>
+            <relation from="30a95f429dfd4fd5beee3a8b1e8d4200" from-iid="6d5767e7c6934bf9ac12cc9bc3e8005d" to="ccf4557065cc43b5a6cf13e26b66f245" to-iid="a9c47b139c3d4880b4a528116f95847e" />
+          </item>
+          <item id="1baca783acc748d48c51740eae6af51b" iid="7b0dc07f6a5c4bafaa0c894a8297bcc6" creation-date="12/01/2026 07:11:38" order-index="14" type="relation">
+            <layout line-style="perpendicular" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="188" y1="374" x2="566" y2="385" start-border-pos="0.34662576687116564" end-border-pos="0.8705357164144516" start-local-pos="81" end-local-pos="45" name-position="4,-13">
+              <points>
+                <point x="188" y="374" />
+                <point x="566" y="385" />
+              </points>
+            </layout>
+            <relation from="30a95f429dfd4fd5beee3a8b1e8d4200" from-iid="6d5767e7c6934bf9ac12cc9bc3e8005d" to="b590466888b446c2b4b86d9c3c7aba70" to-iid="f1974041487c4d50ad5f47103e8bcb14" />
+          </item>
+          <item id="f79cf40dd78144398b6fa961c3010ece" iid="bb78d5b979794f8e9a5b96e79a1bdbaf" creation-date="12/01/2026 07:12:23" order-index="15" type="relation">
+            <layout line-style="perpendicular" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="566" y1="407" x2="188" y2="414" start-border-pos="0.8214285714285714" end-border-pos="0.4079754650592804" start-local-pos="56" end-local-pos="103" name-position="-8,19">
+              <points>
+                <point x="566" y="407" />
+                <point x="188" y="414" />
+              </points>
+            </layout>
+            <relation from="b590466888b446c2b4b86d9c3c7aba70" from-iid="f1974041487c4d50ad5f47103e8bcb14" to="30a95f429dfd4fd5beee3a8b1e8d4200" to-iid="6d5767e7c6934bf9ac12cc9bc3e8005d" />
+          </item>
+          <item id="93225fc1819747ed8e203502e96859ae" iid="d6afd0aa050a44449e5293a5aae93515" creation-date="12/01/2026 07:12:46" order-index="16" type="relation">
+            <layout line-style="perpendicular" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="337" y1="222" x2="141" y2="311" start-border-pos="0.8236607164144516" end-border-pos="0.19350960850715637" start-local-pos="81" end-local-pos="161" name-position="41.5,13">
+              <points>
+                <point x="337" y="222" />
+                <point x="141" y="311" />
+              </points>
+            </layout>
+            <relation from="ccf4557065cc43b5a6cf13e26b66f245" from-iid="a9c47b139c3d4880b4a528116f95847e" to="30a95f429dfd4fd5beee3a8b1e8d4200" to-iid="6d5767e7c6934bf9ac12cc9bc3e8005d" />
+          </item>
+          <item id="259f1a1ea973454aa8402bae962126af" iid="6403d1d26c62462ba9ea9bda55defc46" creation-date="12/01/2026 07:13:18" order-index="17" type="relation">
+            <layout line-style="perpendicular" start-auto-side="false" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="144" y1="474" x2="566" y2="579" start-border-pos="0.5528846153846154" end-border-pos="0.9012605100870132" start-local-pos="164" end-local-pos="47" name-position="0,20">
+              <points>
+                <point x="144" y="474" />
+                <point x="566" y="579" />
+              </points>
+            </layout>
+            <relation from="30a95f429dfd4fd5beee3a8b1e8d4200" from-iid="6d5767e7c6934bf9ac12cc9bc3e8005d" to="905154688b8d4c9298d756a32209bf06" to-iid="a45135a1f37a462db4f7edb8633b6eb7" />
+          </item>
+          <item id="d8618be8430049dca95342a980dd9c37" iid="8e8badae340d43969884056d2fad2dd7" creation-date="12/01/2026 07:13:29" order-index="18" type="relation">
+            <layout line-style="perpendicular" start-auto-side="false" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="566" y1="620" x2="84" y2="474" start-border-pos="0.8151260504201681" end-border-pos="0.625" start-local-pos="60" end-local-pos="104" name-position="11,18">
+              <points>
+                <point x="566" y="620" />
+                <point x="84" y="474" />
+              </points>
+            </layout>
+            <relation from="905154688b8d4c9298d756a32209bf06" from-iid="a45135a1f37a462db4f7edb8633b6eb7" to="30a95f429dfd4fd5beee3a8b1e8d4200" to-iid="6d5767e7c6934bf9ac12cc9bc3e8005d" />
+          </item>
+          <item id="39b6283e46fd444ca4966f701c6d2af9" iid="66ae4cf20c8f4aefb9e04be5e63b0625" creation-date="12/01/2026 07:13:56" order-index="19" type="relation">
+            <layout line-style="perpendicular" start-auto-side="false" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="18" y1="474" x2="1019" y2="825" start-border-pos="0.7043269276618958" end-border-pos="0.794921875" start-local-pos="38" end-local-pos="105" name-position="-18,19">
+              <points>
+                <point x="18" y="474" />
+                <point x="1019" y="825" />
+              </points>
+            </layout>
+            <relation from="30a95f429dfd4fd5beee3a8b1e8d4200" from-iid="6d5767e7c6934bf9ac12cc9bc3e8005d" to="c81a358ae587405a92eed3be36f35c04" to-iid="f3d8aa52df26413892dae480f59d9d0d" />
+          </item>
+          <item id="381271e0bdb9400f8471689331e7be53" iid="8d810662bc384924b2fadb82a1c2687d" creation-date="12/01/2026 07:18:57" order-index="20" type="relation">
+            <layout line-style="perpendicular" start-auto-side="false" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="712" y1="383" x2="1024" y2="474" start-border-pos="0.375" end-border-pos="0.09263392857142858" start-local-pos="56" end-local-pos="83" name-position="0,20">
+              <points>
+                <point x="712" y="383" />
+                <point x="1024" y="474" />
+              </points>
+            </layout>
+            <relation from="b590466888b446c2b4b86d9c3c7aba70" from-iid="f1974041487c4d50ad5f47103e8bcb14" to="56e3791252134a4680fb6eb4aa34dd76" to-iid="431787334f5d4dfe97f61122ad1cf443" />
+          </item>
+          <item id="5bcfa72c28c64bcdbd6d5329ae11f646" iid="5c039295387048a7a20e68c937259a77" creation-date="12/01/2026 07:19:16" order-index="21" type="relation">
+            <layout line-style="perpendicular" start-auto-side="false" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="809" y1="203" x2="712" y2="592" start-border-pos="0.625" end-border-pos="0.3760504275560379" start-local-pos="60" end-local-pos="132" name-position="-39,112">
+              <points>
+                <point x="809" y="203" />
+                <point x="712" y="592" />
+              </points>
+            </layout>
+            <relation from="d5a66eef62d544f9aab0a43375e236f5" from-iid="f675dad3fe214befa6ea5e58b4eecd52" to="905154688b8d4c9298d756a32209bf06" to-iid="a45135a1f37a462db4f7edb8633b6eb7" />
+          </item>
+          <item id="111fc284c6d64549bdeead656bafa60e" iid="baa4677b1d3941cdb436c1b6d7274458" creation-date="12/01/2026 07:20:19" order-index="22" type="relation">
+            <layout line-style="perpendicular" start-auto-side="false" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="1076" y1="521" x2="712" y2="628" start-border-pos="0.5993303582072258" end-border-pos="0.45168067226890757" start-local-pos="96" end-local-pos="135" name-position="-40,27">
+              <points>
+                <point x="1076" y="521" />
+                <point x="712" y="628" />
+              </points>
+            </layout>
+            <relation from="56e3791252134a4680fb6eb4aa34dd76" from-iid="431787334f5d4dfe97f61122ad1cf443" to="905154688b8d4c9298d756a32209bf06" to-iid="a45135a1f37a462db4f7edb8633b6eb7" />
+          </item>
+          <item id="ce29307a738f4942839c40cbc657536b" iid="38132bdf047242988f8e4012a9a66832" creation-date="12/01/2026 07:27:28" order-index="23" type="relation">
+            <layout line-style="perpendicular" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="677" y1="183" x2="483" y2="199" start-border-pos="0.8563829787234043" end-border-pos="0.375" start-local-pos="24" end-local-pos="56" name-position="0,20">
+              <points>
+                <point x="677" y="183" />
+                <point x="483" y="199" />
+              </points>
+            </layout>
+            <relation from="d5a66eef62d544f9aab0a43375e236f5" from-iid="f675dad3fe214befa6ea5e58b4eecd52" to="ccf4557065cc43b5a6cf13e26b66f245" to-iid="a9c47b139c3d4880b4a528116f95847e" />
+          </item>
+          <item id="de6f152085e34e8a84a9c6e3e2cfef1e" iid="657d67fff1d245bd988718d951eb1958" creation-date="12/01/2026 07:27:48" order-index="24" type="relation">
+            <layout line-style="perpendicular" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="1165" y1="760" x2="1367" y2="356" start-border-pos="0.328125" end-border-pos="0.875" start-local-pos="40" end-local-pos="45" name-position="-75.5,134">
+              <points>
+                <point x="1165" y="760" />
+                <point x="1367" y="356" />
+              </points>
+            </layout>
+            <relation from="c81a358ae587405a92eed3be36f35c04" from-iid="f3d8aa52df26413892dae480f59d9d0d" to="adfa477f90e045d485baa71d4b89adde" to-iid="a422e43297284e6ba3f4d1d598f5157c" />
+          </item>
+          <item id="0ae5a73d14a642928f2dfd181bfbd5d3" iid="b887b5df040646d789d8eeeec3b2c0ea" creation-date="12/01/2026 07:28:04" order-index="25" type="relation">
+            <layout line-style="perpendicular" start-auto-side="false" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="1128" y1="720" x2="1367" y2="544" start-border-pos="0.1866438388824463" end-border-pos="0.8774999976158142" start-local-pos="109" end-local-pos="49" name-position="50,18.5">
+              <points>
+                <point x="1128" y="720" />
+                <point x="1367" y="544" />
+              </points>
+            </layout>
+            <relation from="c81a358ae587405a92eed3be36f35c04" from-iid="f3d8aa52df26413892dae480f59d9d0d" to="29bed5b423e140a7978d3873e3d50cc4" to-iid="5bf1f3ae4c454b98a28d20403f333fc4" />
+          </item>
+          <item id="9298c3cd5d9645c0aa221cf1953b8a0a" iid="73c77caf91f24f9c89138cc2a01148a8" creation-date="12/01/2026 07:28:29" order-index="26" type="relation">
+            <layout line-style="perpendicular" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="1092" y1="848" x2="1434" y2="784" start-border-pos="0.625" end-border-pos="0.6240601503759399" start-local-pos="73" end-local-pos="67" name-position="-5.5,16">
+              <points>
+                <point x="1092" y="848" />
+                <point x="1434" y="784" />
+              </points>
+            </layout>
+            <relation from="c81a358ae587405a92eed3be36f35c04" from-iid="f3d8aa52df26413892dae480f59d9d0d" to="fa302227ffe84573bda0282c65a36cb3" to-iid="185ef44a5a784c6286fa1e2550f0df31" />
+          </item>
+        </layer>
+      </diagram>
+    </model>
+  </models>
+</sim-project>
