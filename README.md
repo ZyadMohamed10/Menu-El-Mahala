@@ -1,4 +1,3 @@
-[Uploading README.md…]()
 # Menu El Mahalla (منيو المحلة)
 
 [![Android CI](https://github.com/ZyadMohamed10/Menu-El-Mahala/actions/workflows/android.yml/badge.svg)](https://github.com/ZyadMohamed10/Menu-El-Mahala/actions/workflows/android.yml)

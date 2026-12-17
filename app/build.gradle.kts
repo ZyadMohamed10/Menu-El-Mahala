@@ -39,15 +39,15 @@ android {
 dependencies {
     implementation("com.google.code.gson:gson:2.10.1")
     implementation("io.coil-kt:coil-compose:2.7.0")
-    //عشان اتنقل بين الشاشات
+    // Navigation between screens
     implementation("androidx.navigation:navigation-compose:2.8.5")
     testImplementation("junit:junit:4.13.2")
 
-    // للـ UI Tests (Jetpack Compose)
+    // UI tests (Jetpack Compose)
     androidTestImplementation("androidx.compose.ui:ui-test-junit4:1.7.0")
     debugImplementation("androidx.compose.ui:ui-test-manifest:1.7.0")
 
-// لأيقونات إضافية (مثل المطاعم والخرائط)
+// Extended Material icons
     implementation("androidx.compose.material:material-icons-extended:1.7.6")
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.activity.compose)
